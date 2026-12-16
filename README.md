@@ -1,5 +1,9 @@
 # Block 3 病理 Micro 跑台測驗
 
+**[下載最新版跑台機 ZIP（Block 1、3、5＋猜題）](https://github.com/hsiehtzuchi/block5-micro-quiz/releases/latest/download/Block5_Micro_Quiz.zip)**
+
+完整解壓縮後，用電腦開啟 `Block5_Micro_Quiz.html`，在頁首切換三個 Block。
+
 醫四上第二次病理 Micro（陳漢和）跑台練習網頁：43 片教學片，加上挑戰版 155 題（NUS Pathweb、ExpertPath、EBM 線上玻片、PathologyOutlines、PathPresenter 2 份簡報、老師複習課 EX 2 片盒）。作答後自動判分，看答案時可以打開整段共筆原頁和歷屆考古答案（B07–B11）。
 
 43 片在範圍選單分成四類，範圍選單的「全部 30 片」只出今年第二次範圍（01–31，不含 02），02、32–43 要選自己的分類才會出：
